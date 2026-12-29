@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <title>Zalo Task Tracker</title>
+  <link rel="icon" href="/icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/app.css">
+  <script type="module" src="/js/main.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#page">Bỏ qua thanh điều hướng</a>
+  <header class="app-header">
+    <div class="header-inner">
+      <a class="brand" href="#viec" aria-label="Zalo Task Tracker, về trang Việc">Zalo<span class="brand-dot" aria-hidden="true">·</span>Task</a>
+      <nav class="app-nav" aria-label="Các trang">
+        <a href="#viec" data-page="#viec">Việc</a>
+        <a href="#tai-nguyen" data-page="#tai-nguyen">Tài nguyên</a>
+        <a href="#tin-nhan" data-page="#tin-nhan">Tin nhắn</a>
+        <a href="#cai-dat" data-page="#cai-dat">Cài đặt</a>
+      </nav>
+      <p class="ingest-status" id="ingest-status" data-state="unknown" aria-live="polite">
+        <span class="ingest-dot" aria-hidden="true"></span>
+        <span class="ingest-text" id="ingest-text">Đang kiểm tra…</span>
+      </p>
+      <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Đổi giao diện sáng/tối" title="Đổi giao diện sáng/tối">
+        <svg class="icon icon-moon" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false">
+          <path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/>
+        </svg>
+        <svg class="icon icon-sun" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false">
+          <circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="1.8"/>
+          <path d="M12 2.5v2.5M12 19v2.5M2.5 12H5M19 12h2.5M5.3 5.3l1.8 1.8M16.9 16.9l1.8 1.8M5.3 18.7l1.8-1.8M16.9 7.1l1.8-1.8" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+        </svg>
+      </button>
+    </div>
+  </header>
+  <main id="page" tabindex="-1"></main>
+  <div class="toasts" id="toasts" aria-live="polite"></div>
+</body>
+</html>

@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<style>
+  body { font: 13px/1.45 system-ui, sans-serif; width: 320px; margin: 0; padding: 12px 14px; color: #1d2430; }
+  h1 { font-size: 14px; margin: 0 0 8px; }
+  .row { display: flex; justify-content: space-between; gap: 8px; margin: 3px 0; }
+  .muted { color: #6b7380; }
+  .ok { color: #137333; } .bad { color: #b3261e; }
+  section { border-top: 1px solid #e3e6ea; padding-top: 8px; margin-top: 10px; }
+  button { width: 100%; margin: 4px 0; padding: 6px 8px; border: 1px solid #c9ced6; background: #fff; border-radius: 6px; cursor: pointer; font: inherit; text-align: left; }
+  button:hover { background: #f3f5f8; }
+  button.primary { background: #0b57d0; color: #fff; border-color: #0b57d0; }
+  label { display: flex; gap: 6px; align-items: flex-start; margin: 6px 0; }
+  input[type=number] { width: 56px; }
+  .note { font-size: 12px; color: #6b7380; }
+  #status { min-height: 1.4em; }
+</style>
+</head>
+<body>
+  <h1>Zalo Task Tracker</h1>
+  <div class="row"><span>App trên máy</span><span id="server" class="muted">…</span></div>
+  <div class="row"><span>Tin đã lưu</span><span id="count" class="muted">–</span></div>
+  <div class="row"><span>Task đang mở</span><span id="tasks" class="muted">–</span></div>
+  <div class="row"><span>Đang mở</span><span id="thread" class="muted">–</span></div>
+  <div class="row"><span>Đọc được trên màn hình</span><span id="scanned" class="muted">–</span></div>
+  <div id="status" class="note"></div>
+
+  <section>
+    <label>Nạp lịch sử tối đa <input id="days" type="number" min="1" max="3650" value="90"> ngày</label>
+    <button id="bfCurrent" class="primary">Nạp lịch sử cuộc trò chuyện đang mở</button>
+    <button id="bfAll">Nạp lịch sử TẤT CẢ cuộc trò chuyện</button>
+    <button id="stop">Dừng</button>
+    <div class="note">Nạp tất cả sẽ tự bấm qua từng cuộc trò chuyện — nên chạy lúc không dùng máy. Mở một cuộc trò chuyện sẽ đánh dấu "đã xem".</div>
+  </section>
+
+  <section>
+    <div class="row"><span>Lịch sử nhóm này</span><span id="progress" class="muted">–</span></div>
+    <label><input id="autoScroll" type="checkbox"> <span>Tự cuộn nạp lịch sử nhóm đang mở khi tôi rảnh 1 phút<br><span class="note">Nạp đủ rồi thì mỗi 10 phút đọc bù phần bị sót. Tôi chạm chuột là dừng và về cuối.</span></span></label>
+    <label><input id="autoRead" type="checkbox"> <span>Khi tôi rảnh 5 phút, tự mở các nhóm khác (chưa đọc hoặc chưa nạp đủ lịch sử)<br><span class="note">Tin sẽ bị đánh dấu "đã xem". Tôi quay lại là dừng ngay.</span></span></label>
+  </section>
+
+  <section>
+    <button id="diag">Chẩn đoán (gửi cấu trúc trang, không gửi nội dung chat)</button>
+  </section>
+  <script src="popup.js"></script>
+</body>
+</html>

@@ -1,0 +1,3 @@
+[2026-12-04T08:30:00+07:00] An: Nhớ hoàn thành báo cáo trước 23h59 ngày mai nhé.
+[2026-12-04T09:15:00+07:00] Binh: Cuộc họp nhóm sẽ diễn ra thứ hai lúc 19h.
+2026-12-04T10:00:00+07:00|Chi|Thông báo: đổi deadline nộp đồ án sang 15/12.

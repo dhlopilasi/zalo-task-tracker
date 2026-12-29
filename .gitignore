@@ -1,0 +1,21 @@
+# dữ liệu cá nhân: tin nhắn, khoá API, log — không bao giờ đưa lên
+zalo-group-monitor/data/
+*.db
+*.db-shm
+*.db-wal
+*.sqlite*
+secrets.json
+.env
+*.log
+server.pid
+
+# môi trường và bộ nhớ đệm
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# thư mục của công cụ khác
+.github/modernize/
+zalo-group-monitor/.agents/
+zalo-group-monitor/.claude/

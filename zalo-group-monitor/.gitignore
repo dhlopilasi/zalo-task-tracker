@@ -1,0 +1,9 @@
+*.db
+*.sqlite*
+data/*
+imports/*
+chat_exports/*
+.venv/
+__pycache__/
+*.py[cod]
+.env

@@ -1,0 +1,16 @@
+{
+  "manifest_version": 3,
+  "name": "Zalo Task Tracker (local)",
+  "version": "0.3.2",
+  "description": "Đọc tin nhắn trong tab chat.zalo.me của bạn và gửi về app trên máy (127.0.0.1). Chỉ đọc, không gửi tin.",
+  "key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEA3x7+DDd8O27owRQwNqKEcvhAk+JDXtNbG7kRewe2P/K+ci0Kwj/O9kc8VWEZ0/UjLAKXjTjldwOzvd2jRwQO75clMWcuDZvspCwU7dF7bxviimu8JIuWsYHXdWdbHDcezny3thOZwNxX/gJA2sx3E6HBrPkpxxoJMtDr4COKc6e6E/AdR/KJlAbe+UWxDliLUGZv9etBLrhAekBzt6RXmre8MIZFjbtlEEk07Y6e9yfCJeR10i/eVsx8ysZY8riQzbky3xpbDWAdZmElf+2WnYrdPpj2RPzCUNn1oLlQDrkvBq6WMIpz6/0Pj+3lMxtJU0T45kKNkLBkOsv3LpX3SQIDAQAB",
+  "permissions": ["storage", "tabs", "alarms"],
+  "host_permissions": ["https://chat.zalo.me/*", "http://127.0.0.1:8765/*"],
+  "background": { "service_worker": "background.js" },
+  "content_scripts": [{
+    "matches": ["https://chat.zalo.me/*"],
+    "js": ["selectors.js", "content.js"],
+    "run_at": "document_idle"
+  }],
+  "action": { "default_popup": "popup.html", "default_title": "Zalo Task Tracker" }
+}
