@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+Display:wdth,wght@62.5..100,400..900&family=Noto+Sans:wght@400..900&family=Lato:wght@400;700;900&display=swap"><title>Mẫu 2 · Phòng điều khiển</title>
+<style>
+:root{--bg:#0b1724;--surf:#112233;--surf2:#16304a;--text:#e8f0f6;--muted:#93a9bb;--line:#21405c;--accent:#3ad0b2;--late:#ff6b5b;--warn:#ffc65c;
+--display:"Noto Sans Display";--body:"Lato";}
+*{box-sizing:border-box;margin:0}
+body{background:radial-gradient(1200px 500px at 80% -10%,#15365a 0,transparent 60%),var(--bg);color:var(--text);font:15px/1.5 var(--body);font-variant-numeric:tabular-nums;min-height:100vh}
+header{display:flex;align-items:center;gap:36px;padding:18px 40px}
+.brand{display:flex;align-items:center;gap:10px;font:800 20px/1 var(--display);letter-spacing:-.02em}
+.logo{width:30px;height:30px;border-radius:9px;background:conic-gradient(from 200deg,var(--accent),#2a8cff,var(--accent));display:grid;place-items:center;color:#06202a;font-weight:900}
+nav{display:flex;gap:4px;background:var(--surf);padding:4px;border-radius:10px}
+nav a{padding:7px 16px;border-radius:7px;color:var(--muted);font-weight:600;font-size:14px}
+nav a.on{background:var(--surf2);color:var(--text)}
+.sync{margin-left:auto;display:flex;align-items:center;gap:8px;color:var(--muted);font-size:13px}
+.dot{width:8px;height:8px;border-radius:50%;background:var(--accent);box-shadow:0 0 0 4px #3ad0b233}
+.me{width:34px;height:34px;border-radius:50%;background:#2a8cff;display:grid;place-items:center;font-weight:800;font-size:13px}
+.top{display:grid;grid-template-columns:1.3fr 1fr;gap:20px;padding:10px 40px 20px}
+.hello{background:linear-gradient(135deg,#123a5a,#0f2a42);border:1px solid var(--line);border-radius:16px;padding:22px 26px;display:flex;justify-content:space-between;align-items:center}
+.hello h1{font:800 34px/1.1 var(--display);letter-spacing:-.02em}
+.hello p{color:var(--muted);margin-top:6px}
+.ring{width:110px;height:110px;border-radius:50%;background:conic-gradient(var(--late) 0 14%,var(--warn) 14% 43%,var(--accent) 43% 100%);display:grid;place-items:center}
+.ring div{width:82px;height:82px;border-radius:50%;background:#10304a;display:grid;place-items:center;text-align:center;font:800 28px/1 var(--display)}
+.ring small{display:block;font:600 11px var(--body);color:var(--muted)}
+.trend{background:var(--surf);border:1px solid var(--line);border-radius:16px;padding:18px 22px}
+.trend h2{font:700 15px var(--body);display:flex;justify-content:space-between}
+.trend h2 span{color:var(--muted);font-weight:400;font-size:13px}
+.board{display:grid;grid-template-columns:repeat(3,1fr) 300px;gap:18px;padding:0 40px 40px}
+.col{background:var(--surf);border:1px solid var(--line);border-radius:16px;padding:16px}
+.col h3{display:flex;align-items:center;gap:8px;font:700 15px var(--body);margin-bottom:12px}
+.col h3 i{width:10px;height:10px;border-radius:3px}
+.col h3 em{margin-left:auto;font-style:normal;color:var(--muted);font-weight:600}
+.card{background:var(--surf2);border-radius:12px;padding:13px 14px;margin-bottom:10px;border-left:3px solid var(--accent)}
+.card.late{border-left-color:var(--late)}.card.today{border-left-color:var(--warn)}
+.card .t{font-weight:700;line-height:1.35}
+.card .m{display:flex;align-items:center;gap:8px;margin-top:10px;color:var(--muted);font-size:13px}
+.av{width:24px;height:24px;border-radius:50%;display:grid;place-items:center;font-size:11px;font-weight:800;color:#0b1724;flex:none}
+.card .due{margin-left:auto;font-weight:700;color:var(--text)}
+.card.late .due{color:var(--late)}
+.people h3{margin-bottom:6px}
+.p{display:grid;grid-template-columns:28px 1fr auto;gap:10px;align-items:center;padding:8px 0;border-bottom:1px solid var(--line)}
+.p .av{width:28px;height:28px}
+.p .n{font-weight:600;font-size:14px}
+.p .b{height:5px;border-radius:3px;background:#0b1724;margin-top:5px;overflow:hidden;display:flex}
+.p .b i{height:100%;background:var(--accent)}.p .b i.l{background:var(--late)}
+.p .c{font-weight:800}
+</style></head><body>
+<header><div class="brand"><div class="logo">Z</div>Task Radar</div>
+<nav><a class="on">Việc</a><a>Tài nguyên</a><a>Tin nhắn</a><a>Cài đặt</a></nav>
+<div class="sync"><span class="dot"></span>Đang nhận tin · 14:32</div><div class="me">TP</div></header>
+<section class="top">
+ <div class="hello"><div><h1>Chào Tấn Phát</h1><p>Hôm nay bạn có 2 việc tới hạn và 1 việc đã quá hạn.</p></div>
+  <div class="ring"><div>7<small>việc mở</small></div></div></div>
+ <div class="trend"><h2>Việc mới 7 ngày qua <span>tổng 31</span></h2>
+  <svg viewBox="0 0 300 80" width="100%" height="86" preserveAspectRatio="none">
+   <defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3ad0b2" stop-opacity=".45"/><stop offset="1" stop-color="#3ad0b2" stop-opacity="0"/></linearGradient></defs>
+   <path d="M0,60 L50,48 L100,55 L150,30 L200,38 L250,18 L300,26 L300,80 L0,80Z" fill="url(#g)"/>
+   <path d="M0,60 L50,48 L100,55 L150,30 L200,38 L250,18 L300,26" fill="none" stroke="#3ad0b2" stroke-width="2.5"/>
+   <g fill="#93a9bb" font-size="10" font-family="Lato"><text x="0" y="78">T4</text><text x="96" y="78">T6</text><text x="196" y="78">CN</text><text x="282" y="78">T3</text></g>
+  </svg></div>
+</section>
+<section class="board">
+ <div class="col"><h3><i style="background:var(--late)"></i>Quá hạn<em>1</em></h3>
+  <div class="card late"><div class="t">Gửi báo cáo kiểm thử module đăng nhập</div><div class="m"><span class="av" style="background:#ffb38a">QB</span>Quốc Bảo<span class="due">quá 2 giờ</span></div></div>
+ </div>
+ <div class="col"><h3><i style="background:var(--warn)"></i>Hôm nay<em>2</em></h3>
+  <div class="card today"><div class="t">Chuẩn bị slide họp sprint 7</div><div class="m"><span class="av" style="background:#c7a6ff">TH</span>Thu Hà · cả nhóm<span class="due">17:00</span></div></div>
+  <div class="card today"><div class="t">Review merge request tích hợp model phân vùng mới</div><div class="m"><span class="av" style="background:#8fd3ff">ĐL</span>Đức Long<span class="due">21:00</span></div></div>
+ </div>
+ <div class="col"><h3><i style="background:var(--accent)"></i>Tuần này và sau<em>3</em></h3>
+  <div class="card"><div class="t">Cập nhật tài liệu API cho đối tác</div><div class="m"><span class="av" style="background:#9ff0c9">MA</span>Minh Anh<span class="due">T6 10:00</span></div></div>
+  <div class="card"><div class="t">Deploy bản sửa lỗi lên staging</div><div class="m"><span class="av" style="background:#ffe08a">HN</span>Đang chờ Hoàng Nam<span class="due">T5</span></div></div>
+  <div class="card"><div class="t">Tạo test case cho chức năng xuất báo cáo</div><div class="m"><span class="av" style="background:#ff9fc4">NT</span>Ngọc Trâm<span class="due">chưa có hạn</span></div></div>
+ </div>
+ <div class="col people"><h3>Mọi người</h3>
+  <div class="p"><span class="av" style="background:#8fd3ff">ĐL</span><div><div class="n">Đức Long</div><div class="b"><i style="width:100%"></i></div></div><span class="c">18</span></div>
+  <div class="p"><span class="av" style="background:#ffb38a">QB</span><div><div class="n">Quốc Bảo</div><div class="b"><i style="width:60%"></i><i class="l" style="width:6%"></i></div></div><span class="c">12</span></div>
+  <div class="p"><span class="av" style="background:#c7a6ff">TH</span><div><div class="n">Thu Hà</div><div class="b"><i style="width:33%"></i><i class="l" style="width:6%"></i></div></div><span class="c">7</span></div>
+  <div class="p"><span class="av" style="background:#ff9fc4">NT</span><div><div class="n">Ngọc Trâm</div><div class="b"><i style="width:22%"></i><i class="l" style="width:11%"></i></div></div><span class="c">6</span></div>
+  <div class="p"><span class="av" style="background:#ffe08a">HN</span><div><div class="n">Hoàng Nam</div><div class="b"><i style="width:17%"></i><i class="l" style="width:11%"></i></div></div><span class="c">5</span></div>
+  <div class="p"><span class="av" style="background:#9ff0c9">MA</span><div><div class="n">Minh Anh</div><div class="b"><i style="width:22%"></i><i class="l" style="width:6%"></i></div></div><span class="c">5</span></div>
+ </div>
+</section></body></html>

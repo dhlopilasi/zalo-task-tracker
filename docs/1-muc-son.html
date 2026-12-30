@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+Display:wdth,wght@62.5..100,400..900&family=Noto+Sans:wght@400..900&family=Lato:wght@400;700;900&display=swap"><title>Mẫu 1 · Mực và son</title>
+<style>
+:root{--bg:#fbfbf9;--ink:#141414;--muted:#5d5d5a;--line:#e3e2dd;--accent:#d7361f;--soft:#f1f0ec;
+--display:"Noto Sans Display";--body:"Noto Sans";}
+*{box-sizing:border-box;margin:0}
+body{background:var(--bg);color:var(--ink);font:15px/1.5 var(--body);font-variant-numeric:tabular-nums}
+header{display:flex;align-items:baseline;gap:40px;padding:22px 56px;border-bottom:1px solid var(--ink)}
+.brand{font:800 22px/1 var(--display);letter-spacing:-.03em}
+.brand span{color:var(--accent)}
+nav{display:flex;gap:28px;font-size:15px}
+nav a{color:var(--muted);text-decoration:none}
+nav a.on{color:var(--ink);font-weight:700;box-shadow:inset 0 -2px 0 var(--accent)}
+.sync{margin-left:auto;color:var(--muted);font-size:13px}
+.sync b{color:#1d7a3e;font-weight:600}
+.mast{display:grid;grid-template-columns:1fr auto;align-items:end;padding:40px 56px 28px;border-bottom:1px solid var(--line)}
+.date{font:800 92px/.9 var(--display);font-stretch:75%;letter-spacing:-.04em}
+.date small{display:block;font:600 22px/1.3 var(--body);letter-spacing:0;color:var(--muted);margin-bottom:10px}
+.tally{display:flex;gap:44px;text-align:right}
+.tally div{font:800 64px/1 var(--display);font-stretch:75%}
+.tally div.red{color:var(--accent)}
+.tally span{display:block;font:500 13px/1.4 var(--body);color:var(--muted);margin-top:6px}
+main{display:grid;grid-template-columns:minmax(0,1fr) 360px;gap:56px;padding:32px 56px 56px}
+h2{font:700 13px/1 var(--body);color:var(--muted);margin:30px 0 12px;display:flex;gap:10px;align-items:center}
+h2:first-child{margin-top:0}
+h2::after{content:"";flex:1;height:1px;background:var(--line)}
+h2.red{color:var(--accent)}
+.rail{position:relative;padding-left:96px}
+.item{position:relative;padding:14px 0 16px;border-bottom:1px solid var(--line)}
+.when{position:absolute;left:-96px;top:15px;width:80px;font:700 15px/1.2 var(--body)}
+.when em{display:block;font-style:normal;font-weight:400;color:var(--muted);font-size:13px}
+.red .when,.item.late .when{color:var(--accent)}
+.item::before{content:"";position:absolute;left:-12px;top:21px;width:8px;height:8px;border-radius:50%;background:var(--ink)}
+.item.late::before{background:var(--accent);box-shadow:0 0 0 4px #f6d5cf}
+.title{font-weight:600;font-size:17px;line-height:1.35;max-width:60ch}
+.meta{color:var(--muted);font-size:13px;margin-top:4px}
+.meta b{color:var(--ink);font-weight:600}
+.acts{display:flex;gap:8px;margin-top:12px}
+.btn{border:1px solid var(--ink);background:none;font:600 13px var(--body);padding:6px 14px;border-radius:2px}
+.btn.pri{background:var(--ink);color:#fff}
+.wait .item::before{background:#fff;border:2px solid var(--ink)}
+aside h3{font:800 34px/1 var(--display);font-stretch:75%;letter-spacing:-.02em;margin-bottom:6px}
+aside p{color:var(--muted);font-size:13px;margin-bottom:18px}
+.person{display:grid;grid-template-columns:1fr 34px;gap:4px 10px;align-items:center;padding:9px 0;border-bottom:1px solid var(--line)}
+.person .n{font-weight:600}
+.person .c{text-align:right;font-weight:700}
+.bar{grid-column:1/-1;height:6px;background:var(--soft);display:flex}
+.bar i{display:block;height:100%;background:var(--ink)}
+.bar i.l{background:var(--accent)}
+.note{margin-top:22px;padding:16px;background:var(--soft);font-size:13px;color:var(--muted)}
+.note b{color:var(--ink)}
+</style></head><body>
+<header><div class="brand">Zalo<span>·</span>Task</div>
+<nav><a class="on">Việc</a><a>Tài nguyên</a><a>Tin nhắn</a><a>Cài đặt</a></nav>
+<div class="sync"><b>●</b> Nhận tin lúc 14:32</div></header>
+<section class="mast">
+ <div class="date"><small>Chào Tấn Phát, hôm nay là</small>Thứ Ba, 29/12</div>
+ <div class="tally"><div class="red">1<span>Quá hạn</span></div><div>2<span>Hôm nay</span></div><div>4<span>Tuần này</span></div></div>
+</section>
+<main><div>
+ <h2 class="red">Quá hạn</h2>
+ <div class="rail red">
+  <div class="item late"><div class="when">12:00<em>quá 2 giờ</em></div>
+   <div class="title">Gửi báo cáo kiểm thử module đăng nhập</div>
+   <div class="meta">từ <b>Quốc Bảo</b> · Nhóm Kỹ thuật</div>
+   <div class="acts"><button class="btn pri">Xong</button><button class="btn">Hoãn</button><button class="btn">Không phải task</button></div></div>
+ </div>
+ <h2>Hôm nay</h2>
+ <div class="rail">
+  <div class="item"><div class="when">17:00<em>còn 2 giờ</em></div><div class="title">Chuẩn bị slide họp sprint 7</div><div class="meta">từ <b>Thu Hà</b> · Dự án Dental · gửi cả nhóm</div></div>
+  <div class="item"><div class="when">21:00<em>còn 6 giờ</em></div><div class="title">Review merge request tích hợp model phân vùng mới</div><div class="meta">từ <b>Đức Long</b> · Nhóm Kỹ thuật</div></div>
+ </div>
+ <h2>Tuần này</h2>
+ <div class="rail">
+  <div class="item"><div class="when">T6<em>10:00</em></div><div class="title">Cập nhật tài liệu API cho đối tác</div><div class="meta">từ <b>Minh Anh</b> · Phòng Kinh doanh</div></div>
+ </div>
+ <div class="rail wait">
+  <div class="item"><div class="when">T5<em>đang chờ</em></div><div class="title">Deploy bản sửa lỗi lên staging</div><div class="meta">bạn giao cho <b>Hoàng Nam</b> · Nhóm Kỹ thuật</div></div>
+ </div>
+ <h2>Chưa có hạn</h2>
+ <div class="rail"><div class="item"><div class="when">—<em>chưa rõ</em></div><div class="title">Tạo test case cho chức năng xuất báo cáo</div><div class="meta">từ <b>Ngọc Trâm</b> · Dự án Dental</div></div></div>
+</div>
+<aside><h3>Mọi người</h3><p>Việc đang mở của từng người, đỏ là phần quá hạn.</p>
+ <div class="person"><span class="n">Đức Long</span><span class="c">18</span><div class="bar"><i style="width:100%"></i></div></div>
+ <div class="person"><span class="n">Quốc Bảo</span><span class="c">12</span><div class="bar"><i style="width:61%"></i><i class="l" style="width:6%"></i></div></div>
+ <div class="person"><span class="n">Thu Hà</span><span class="c">7</span><div class="bar"><i style="width:33%"></i><i class="l" style="width:6%"></i></div></div>
+ <div class="person"><span class="n">Ngọc Trâm</span><span class="c">6</span><div class="bar"><i style="width:22%"></i><i class="l" style="width:11%"></i></div></div>
+ <div class="person"><span class="n">Hoàng Nam</span><span class="c">5</span><div class="bar"><i style="width:17%"></i><i class="l" style="width:11%"></i></div></div>
+ <div class="person"><span class="n">Minh Anh</span><span class="c">5</span><div class="bar"><i style="width:22%"></i><i class="l" style="width:6%"></i></div></div>
+ <div class="person"><span class="n">Lan Phương</span><span class="c">4</span><div class="bar"><i style="width:11%"></i><i class="l" style="width:11%"></i></div></div>
+ <div class="note"><b>AI đã xem 85 tin hôm nay.</b> 13 tin AI cho là không phải task, bấm để xem lại.</div>
+</aside></main></body></html>

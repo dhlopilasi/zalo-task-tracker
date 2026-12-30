@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+Display:wdth,wght@62.5..100,400..900&family=Noto+Sans:wght@400..900&family=Lato:wght@400;700;900&display=swap"><title>Mẫu 4 · Lịch tuần</title>
+<style>
+:root{--bg:#eef0ec;--surf:#ffffff;--ink:#17261f;--muted:#55635b;--line:#d5dad3;--forest:#1f5c45;--forest2:#e2efe8;--late:#c43d2b;--lateBg:#fbe7e3;
+--display:"Noto Sans Display";--body:"Noto Sans";}
+*{box-sizing:border-box;margin:0}
+body{background:var(--bg);color:var(--ink);font:14px/1.5 var(--body);font-variant-numeric:tabular-nums;display:grid;grid-template-columns:250px 1fr;min-height:100vh}
+.side{background:var(--forest);color:#e9f3ee;padding:22px 18px;display:flex;flex-direction:column;gap:18px}
+.brand{font:800 22px/1 var(--display);letter-spacing:-.02em}
+.side nav a{display:flex;align-items:center;gap:10px;padding:9px 12px;border-radius:9px;color:#cfe3d8;font-weight:600}
+.side nav a.on{background:#ffffff1f;color:#fff}
+.side nav svg{width:18px;height:18px;stroke:currentColor;fill:none;stroke-width:2}
+.side h3{font:700 13px var(--body);color:#a8c9b8;margin-top:8px}
+.who{display:grid;grid-template-columns:34px 1fr auto;gap:10px;align-items:center}
+.ring{width:34px;height:34px;border-radius:50%;display:grid;place-items:center}
+.ring span{width:26px;height:26px;border-radius:50%;background:var(--forest);display:grid;place-items:center;font-size:10px;font-weight:800}
+.who .n{font-weight:600;font-size:13px}.who .c{font-weight:800}
+.sync{margin-top:auto;font-size:12px;color:#a8c9b8}
+main{padding:22px 30px 30px}
+.top{display:flex;align-items:flex-end;gap:20px;margin-bottom:18px}
+.top h1{font:800 40px/1 var(--display);letter-spacing:-.03em}
+.top p{color:var(--muted);padding-bottom:4px}
+.seg{margin-left:auto;display:flex;background:var(--surf);border:1px solid var(--line);border-radius:10px;padding:3px}
+.seg a{padding:6px 14px;border-radius:7px;font-weight:600;color:var(--muted)}
+.seg a.on{background:var(--forest);color:#fff}
+.late{display:flex;gap:16px;align-items:center;background:var(--lateBg);border:1px solid #f0c3bb;border-radius:14px;padding:12px 16px;margin-bottom:16px}
+.late b{color:var(--late)}
+.late .btn{margin-left:auto}
+.btn{border:0;background:var(--forest);color:#fff;font:700 13px var(--body);padding:7px 14px;border-radius:8px}
+.week{display:grid;grid-template-columns:repeat(7,1fr);gap:10px}
+.day{background:var(--surf);border:1px solid var(--line);border-radius:14px;min-height:430px;padding:10px}
+.day.today{border:2px solid var(--forest);background:linear-gradient(var(--forest2),#fff 120px)}
+.day h2{font:700 13px var(--body);color:var(--muted);display:flex;justify-content:space-between;margin-bottom:10px}
+.day h2 b{font:800 22px/1 var(--display);color:var(--ink)}
+.today h2,.today h2 b{color:var(--forest)}
+.ev{border-radius:10px;padding:9px 10px;margin-bottom:8px;background:#f3f5f2;border-left:4px solid var(--forest)}
+.ev .h{font-weight:800;font-size:12px;color:var(--forest)}
+.ev .t{font-weight:600;line-height:1.35;margin-top:2px}
+.ev .m{font-size:12px;color:var(--muted);margin-top:4px}
+.ev.wait{background:#fff;border:1px dashed #8aa596;border-left:4px solid #8aa596}
+.ev.wait .h{color:#5f7a6c}
+.free{color:#9aa79f;font-size:12px;text-align:center;margin-top:40px}
+.nodl{margin-top:16px;background:var(--surf);border:1px solid var(--line);border-radius:14px;padding:12px 16px;display:flex;gap:14px;align-items:center}
+.nodl h3{font:700 14px var(--body)}
+.nodl span{color:var(--muted)}
+</style></head><body>
+<aside class="side"><div class="brand">Zalo Task</div>
+ <nav><a class="on"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="17" rx="3"/><path d="M3 9h18M8 2v4M16 2v4"/></svg>Việc</a>
+  <a><svg viewBox="0 0 24 24"><path d="M4 4h7l2 3h7v13H4z"/></svg>Tài nguyên</a>
+  <a><svg viewBox="0 0 24 24"><path d="M4 5h16v11H9l-5 4z"/></svg>Tin nhắn</a>
+  <a><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M5 5l2 2M17 17l2 2M5 19l2-2M17 7l2-2"/></svg>Cài đặt</a></nav>
+ <h3>Mọi người</h3>
+ <div class="who"><div class="ring" style="background:conic-gradient(#f2c14e 0 100%,#ffffff22 0)"><span>ĐL</span></div><span class="n">Đức Long</span><span class="c">18</span></div>
+ <div class="who"><div class="ring" style="background:conic-gradient(#ff8a73 0 8%,#f2c14e 8% 66%,#ffffff22 0)"><span>QB</span></div><span class="n">Quốc Bảo</span><span class="c">12</span></div>
+ <div class="who"><div class="ring" style="background:conic-gradient(#ff8a73 0 14%,#f2c14e 14% 39%,#ffffff22 0)"><span>TH</span></div><span class="n">Thu Hà</span><span class="c">7</span></div>
+ <div class="who"><div class="ring" style="background:conic-gradient(#ff8a73 0 33%,#f2c14e 33% 33%,#ffffff22 0)"><span>NT</span></div><span class="n">Ngọc Trâm</span><span class="c">6</span></div>
+ <div class="who"><div class="ring" style="background:conic-gradient(#ff8a73 0 40%,#ffffff22 0)"><span>HN</span></div><span class="n">Hoàng Nam</span><span class="c">5</span></div>
+ <div class="who"><div class="ring" style="background:conic-gradient(#ff8a73 0 20%,#f2c14e 20% 28%,#ffffff22 0)"><span>MA</span></div><span class="n">Minh Anh</span><span class="c">5</span></div>
+ <div class="sync">● Nhận tin lúc 14:32</div>
+</aside>
+<main>
+ <div class="top"><h1>Tuần 53</h1><p>28/12 đến 3/1 · 7 việc của bạn</p><div class="seg"><a>Danh sách</a><a class="on">Tuần</a><a>Tháng</a></div></div>
+ <div class="late"><b>Quá hạn 2 giờ:</b> Gửi báo cáo kiểm thử module đăng nhập · từ Quốc Bảo<button class="btn">Xong</button></div>
+ <div class="week">
+  <div class="day"><h2>T2 <b>28</b></h2><div class="free">Không có việc</div></div>
+  <div class="day today"><h2>Hôm nay <b>29</b></h2>
+   <div class="ev"><div class="h">17:00</div><div class="t">Chuẩn bị slide họp sprint 7</div><div class="m">Thu Hà · cả nhóm</div></div>
+   <div class="ev"><div class="h">21:00</div><div class="t">Review merge request tích hợp model mới</div><div class="m">Đức Long</div></div></div>
+  <div class="day"><h2>T4 <b>30</b></h2><div class="free">Không có việc</div></div>
+  <div class="day"><h2>T5 <b>31</b></h2>
+   <div class="ev wait"><div class="h">Đang chờ</div><div class="t">Deploy bản sửa lỗi lên staging</div><div class="m">bạn giao Hoàng Nam</div></div></div>
+  <div class="day"><h2>T6 <b>1</b></h2>
+   <div class="ev"><div class="h">10:00</div><div class="t">Cập nhật tài liệu API cho đối tác</div><div class="m">Minh Anh</div></div></div>
+  <div class="day"><h2>T7 <b>2</b></h2><div class="free">Không có việc</div></div>
+  <div class="day"><h2>CN <b>3</b></h2><div class="free">Không có việc</div></div>
+ </div>
+ <div class="nodl"><h3>Chưa có hạn (1)</h3><span>Tạo test case cho chức năng xuất báo cáo · từ Ngọc Trâm</span></div>
+</main></body></html>
